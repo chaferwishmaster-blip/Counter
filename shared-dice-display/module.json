@@ -1,0 +1,19 @@
+{
+  "name": "shared-dice-display",
+  "title": "Shared Dice Display",
+  "description": "A module to display a shared 3D die using Dice So Nice appearance.",
+  "version": "1.0.0",
+  "minimumCoreVersion": "12.0.0",
+  "compatibleCoreVersion": "12.0.0",
+  "author": "Senior FoundryVTT Developer",
+  "manifest": "https://example.com/shared-dice-display/module.json",
+  "download": "https://example.com/shared-dice-display/download.zip",
+  "dependencies": [
+    {
+      "name": "dice-so-nice",
+      "type": "module"
+    }
+  ],
+  "esmodules": ["main.js"],
+  "styles": ["styles.css"]
+}
